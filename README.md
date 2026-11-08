@@ -26,7 +26,7 @@ TypeScript and Python modules follow the same pattern when needed.
 
 | Item | State |
 |---|---|
-| Org, remotes, licence | Org `corbet-foss`; remotes on Forgejo, GitHub, GitLab, Bitbucket; licence LGPL-3.0-or-later (see `LICENSE.md`) |
+| Org, remotes, licence | Org `corbet-libre`; remotes on Forgejo, GitHub, GitLab, Bitbucket; licence LGPL-3.0-or-later (see `LICENSE.md`) |
 | SDK language | Go (proposed) |
 | Generated SDK files | Not committed; run `dagger develop` inside a module to generate them |
 
