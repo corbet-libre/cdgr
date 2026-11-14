@@ -4,7 +4,9 @@ project = "cdgr"
 # Gates from evidenced source (see review); no full-test claims beyond these.
 [checks.verify]
 kind = "commands"
-commands = [["bash", ".ci/verify.sh"]]
+commands = [
+  ["bash", "-c", "set -euo pipefail\ntest -z \"$(gofmt -l rust/)\""],
+]
 cache_tools = [["go", "version"]]
 cache_outputs = []
 
@@ -15,5 +17,10 @@ scheduler = "forgejo"
 runs_on = "linux"
 checks = ["verify"]
 workflow = "ci"
-command = ["bash", ".ci/run-cached.sh"]
+command = ["ccid:run-declared-checks"]
 events = ["manual"]
+
+[runtime]
+tools = ["go"]
+
+[toolchain]
